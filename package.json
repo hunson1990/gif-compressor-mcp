@@ -1,0 +1,49 @@
+{
+  "name": "gif-compressor-mcp",
+  "version": "0.1.0",
+  "description": "Private local GIF inspection and compression tools for MCP clients.",
+  "type": "module",
+  "bin": {
+    "gif-compressor-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node test/integration.mjs",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "gif",
+    "gif-compressor",
+    "gifsicle"
+  ],
+  "homepage": "https://gifcompressor.cc/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hunson1990/gif-compressor-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hunson1990/gif-compressor-mcp/issues"
+  },
+  "mcpName": "cc.gifcompressor/gif-compressor",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "gifsicle": "7.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
